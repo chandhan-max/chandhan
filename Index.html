@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chandhan | Tech Blog</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #334155;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 8%;
+    }
+
+    .hero h1 {
+      font-size: 55px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      max-width: 650px;
+      font-size: 20px;
+      color: #94a3b8;
+      margin-bottom: 30px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-right: 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .github {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    .linkedin {
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 25px;
+      color: #38bdf8;
+    }
+
+    .about p {
+      max-width: 800px;
+      color: #cbd5e1;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #334155;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #f8fafc;
+    }
+
+    .card p {
+      color: #94a3b8;
+    }
+
+    .blog-post {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #334155;
+      color: #64748b;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Chandhan.dev</div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#blog">Blog</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hi, I'm <span>Chandhan</span> 👋</h1>
+
+    <p>
+      Engineering student passionate about Software Development,
+      Artificial Intelligence, Machine Learning and Cybersecurity.
+      This is where I share what I learn and build.
+    </p>
+
+    <div class="buttons">
+      <a class="github"
+         href="https://github.com/chandhan-max"
+         target="_blank">
+        GitHub
+      </a>
+
+      <a class="linkedin"
+         href="https://www.linkedin.com/"
+         target="_blank">
+        LinkedIn
+      </a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+
+    <p>
+      I'm Chandhan K C, an engineering student interested in building
+      real-world technology solutions. I'm currently developing my
+      skills in programming, AI/ML, full-stack development and
+      cybersecurity.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🏏 Cricket AI Analytics</h3>
+        <p>
+          AI-powered cricket analytics platform using React,
+          FastAPI, Python and Machine Learning to analyze players
+          and predict match outcomes.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🩸 LifeDrop</h3>
+        <p>
+          AI-driven smart blood bank management system using
+          AI/ML, IoT and cloud technologies to improve blood
+          availability and donor management.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🔐 Cybersecurity Learning</h3>
+        <p>
+          Learning ethical hacking, networking, Linux, Nmap and
+          cybersecurity through practical labs and challenges.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Latest Blog Posts</h2>
+
+    <div class="cards">
+
+      <div class="card blog-post">
+        <h3>My Journey Into Cybersecurity</h3>
+        <p>
+          Sharing my experience learning cybersecurity,
+          ethical hacking and practical security labs.
+        </p>
+      </div>
+
+      <div class="card blog-post">
+        <h3>Building My First AI Project</h3>
+        <p>
+          What I learned while building an AI-powered cricket
+          analytics platform.
+        </p>
+      </div>
+
+      <div class="card blog-post">
+        <h3>My Developer Learning Journey</h3>
+        <p>
+          The skills I'm learning and the projects I'm building
+          to become job-ready.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Chandhan K C | Built with HTML & CSS
+  </footer>
+
+</body>
+</html>
